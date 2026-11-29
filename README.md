@@ -1,33 +1,255 @@
-<h1 align="center">Hi 👋, I'm Sunny</h1>
-<h3 align="center">A passionate Data Analyst from India</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sunnykr9012&label=Profile%20views&color=0e75b6&style=flat" alt="sunnykr9012" /> </p>
+<!-- ==================== HEADER ==================== -->
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sunnykr9012" alt="sunnykr9012" /></a> </p>
+<div align="center">
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B65,100:00BFFF&height=220&section=header&text=SUNNY%20KUMAR&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Data%20Analyst&descSize=18&descAlignY=55&animation=fadeIn"/>
 
-- 🌱 I’m currently learning **Tensorflow, pyTorch, Pandas,And Other**
+<a href="https://github.com/sunnykr9012">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Data+Analyst;Building+Modern+Web+Applications;Exploring+AI+and+Machine+Learning;Always+Learning+and+Building" alt="Typing SVG"/>
+</a>
 
-- 👨‍💻 All of my projects are available at [https://portfolio-nine-brown-82.vercel.app/]()
+<br/>
 
-- 📫 How to reach me **sunnykr9012@gamil.com**
+<a href="https://portfolio-nine-brown-82.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-0078D4?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://github.com/sunnykr9012">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="mailto:sunnykr9012@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-- ⚡ Fun fact **I think I am Very Simple 😃**
+<br/><br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/sunny kumar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="sunny kumar" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/sunny kumar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sunny kumar" height="30" width="40" /></a>
-<a href="https://kaggle.com/sunny kumar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="sunny kumar" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/sunny kumar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="sunny kumar" height="30" width="40" /></a>
-</p>
+<img src="https://komarev.com/ghpvc/?username=sunnykr9012&label=PROFILE+VIEWS&color=0078D4&style=flat-square"/>
+<img src="https://img.shields.io/github/followers/sunnykr9012?label=FOLLOWERS&style=flat-square&color=0078D4"/>
+<img src="https://img.shields.io/github/stars/sunnykr9012?label=STARS&style=flat-square&color=0078D4"/>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://hive.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" alt="hive" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sunnykr9012&show_icons=true&locale=en&layout=compact" alt="sunnykr9012" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sunnykr9012&show_icons=true&locale=en" alt="sunnykr9012" /></p>
+<!-- ==================== ABOUT ME ==================== -->
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sunnykr9012&" alt="sunnykr9012" /></p>
+## 👨‍💻 About Me
+
+I am a developer and data analyst from India, passionate about building modern web applications, transforming data into meaningful insights, and exploring emerging technologies.
+
+- 🚀 Currently building **Zewelra — E-commerce Platform**
+- 💻 Interested in **Full Stack Development & Data Analytics**
+- 🧠 Exploring **Artificial Intelligence & Machine Learning**
+- 🌱 Currently learning **TensorFlow, PyTorch and Advanced Development**
+- ⚙️ Interested in **Automation, APIs and Cloud Technologies**
+- 🤝 Open to collaboration on innovative projects
+- 🌐 Portfolio: [Explore My Work](https://portfolio-nine-brown-82.vercel.app/)
+- 📫 Contact: **sunnykr9012@gmail.com**
+- 📍 Based in India
+
+> Build with purpose. Learn continuously. Improve every day.
+
+---
+
+<!-- ==================== TECH STACK ==================== -->
+
+## 🛠️ Technology Stack
+
+<div align="center">
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,sass&theme=dark"/>
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,django&theme=dark"/>
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&theme=dark"/>
+
+### Data Science & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn&theme=dark"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logoColor=white"/>
+
+### Cloud & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,aws,gcp,vercel,vscode&theme=dark"/>
+
+### Design & Creative Tools
+
+<img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark"/>
+
+</div>
+
+---
+
+<!-- ==================== FEATURED PROJECTS ==================== -->
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💎 Zewelra
+
+Modern e-commerce web application focused on jewellery products and online shopping.
+
+**Category:** Full Stack Development
+
+<a href="https://github.com/sunnykr9012/zewelra">
+<img src="https://img.shields.io/badge/View_Repository-0078D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 Developer Portfolio
+
+Personal portfolio showcasing projects, technical skills and professional experience.
+
+**Category:** Web Development
+
+<a href="https://github.com/sunnykr9012/Portfolioo">
+<img src="https://img.shields.io/badge/Repository-0078D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://portfolio-nine-brown-82.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Demo-181717?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Learning Management System
+
+Application focused on digital learning and educational management.
+
+**Category:** Application Development
+
+<a href="https://github.com/sunnykr9012/LMS">
+<img src="https://img.shields.io/badge/View_Repository-0078D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Data Analytics & Machine Learning
+
+Exploring data analysis, visualization, predictive modelling and machine learning.
+
+**Category:** Data Science
+
+<a href="https://github.com/sunnykr9012?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_Projects-0078D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ==================== GITHUB STATS ==================== -->
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sunnykr9012&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00BFFF&icon_color=00BFFF&text_color=C9D1D9&include_all_commits=true&rank_icon=github" alt="GitHub Stats"/>
+
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunnykr9012&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00BFFF&text_color=C9D1D9&langs_count=8" alt="Most Used Languages"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=sunnykr9012&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+<!-- ==================== ACTIVITY GRAPH ==================== -->
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sunnykr9012&bg_color=0d1117&color=00bfff&line=00bfff&point=ffffff&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Activity" alt="Contribution Activity Graph"/>
+
+</div>
+
+---
+
+<!-- ==================== CURRENT FOCUS ==================== -->
+
+## 🎯 Current Focus
+
+```yaml
+developer:
+  name: Sunny Kumar
+  location: India
+
+  interests:
+    - Full Stack Development
+    - Data Analytics
+    - Artificial Intelligence
+    - Machine Learning
+    - Automation
+
+  current_project:
+    - Zewelra E-commerce Platform
+
+  learning:
+    - Advanced Web Development
+    - TensorFlow
+    - PyTorch
+    - Cloud Technologies
+
+  goals:
+    - Build scalable applications
+    - Write clean and maintainable code
+    - Contribute to open source
+    - Continuously improve technical skills
+```
+
+---
+
+<!-- ==================== CONTACT ==================== -->
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<p>Open to collaboration, innovative projects and professional opportunities.</p>
+
+<a href="https://portfolio-nine-brown-82.vercel.app/">
+<img src="https://img.shields.io/badge/Personal_Website-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="mailto:sunnykr9012@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/sunnykr9012">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my GitHub profile!**
+
+⭐ Explore my repositories and feel free to connect.
+
+</div>
+
+<!-- ==================== FOOTER ==================== -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B65,100:00BFFF&height=120&section=footer"/>
