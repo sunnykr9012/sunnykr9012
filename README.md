@@ -42,7 +42,7 @@ Developer and data analyst from India, interested in modern web applications, da
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sunnykr9012&bg_color=080d1f&color=a5b4fc&line=818cf8&point=22d3ee&area=true&hide_border=true" alt="Contribution activity" />
 </div>
 
-<!-- Enable the following sections after successful workflow runs.
+ Enable the following sections after successful workflow runs.
 ## Contribution snake
 ![Contribution snake](https://raw.githubusercontent.com/sunnykr9012/sunnykr9012/output/github-snake.svg)
 
@@ -51,6 +51,6 @@ Developer and data analyst from India, interested in modern web applications, da
 
 ## Advanced metrics
 ![GitHub metrics](github-metrics.svg)
--->
+
 
 <img width="100%" src="assets/footer.svg" alt="Open to collaboration" />
